@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align:center;
+    
+}
+@font-face {
+    font-family: 'digital-7';
+    src: url('digital-7.ttf') format('truetype');
+}
+h3{
+    margin:16px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:white;
+    font-size:40px;
+}
+h1{
+    background-color: black;
+    color:white;
+    padding:25px;
+    font-size:90px;
+    text-align:end;
+    font-family: 'digital-7', sans-serif;
+    margin:0px;
+}
+
+.button-wrapper{
+    gap:8px;
+    margin:16px;
+    display:flex;
+}
+
+button{
+    font-family: 'digital-7', sans-serif;
+    background-color:#1B244A;
+    border:1px solid #9AABD8;
+    height:45px;
+    width:45px;
+    border-radius: 5px;
+    color:#9AABD8;
+    font-size:20px;
+}
+
